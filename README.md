@@ -92,3 +92,6 @@ SludgeSlug's own repos.
 - Support address is `sludgesoft@gmail.com`, and it appears on `index.html`,
   `questgun.html`, `support.html`, `privacy.html` and `terms.html`. Change it in
   all five.
+- **`zerohour-privacy.html` says Zero Hour declares no `INTERNET` permission.** That is true only
+  once ReloadArcade backlog B65 ships (OpenXR Meta Quest Support > Force Remove Internet
+  Permission). Check `aapt dump permissions` on the store APK before pushing or submitting.

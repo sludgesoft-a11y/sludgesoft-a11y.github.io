@@ -61,8 +61,8 @@
 <h2 id="3-how-the-app-is-built">3. How the app is built</h2>
 <ul>
   <li><strong>No third-party data SDKs.</strong> Zero Hour is built with the Unity engine and the standard OpenXR and Meta OpenXR libraries used to talk to the headset. Unity Analytics, Unity Cloud Diagnostics and crash reporting are switched off. There is no advertising library and no social integration.</li>
-  <li><strong>No network use.</strong> Zero Hour contains no code that opens a network connection. The installed package declares Android's <code>INTERNET</code> permission because the Unity engine adds it by default; the game does not use it, and sends nothing.</li>
-  <li><strong>The other permissions.</strong> <code>org.khronos.openxr.permission.OPENXR</code> and <code>org.khronos.openxr.permission.OPENXR_SYSTEM</code> are required by the standard OpenXR loader to talk to the headset's VR runtime. Neither grants access to storage, the camera, the microphone, your location or your account.</li>
+  <li><strong>No network permission.</strong> Zero Hour declares no <code>INTERNET</code> permission, so Android prevents it from opening any network connection at all. It is not that we choose not to send data; the game is technically incapable of sending it.</li>
+  <li><strong>The only permissions present.</strong> The installed package declares exactly two: <code>org.khronos.openxr.permission.OPENXR</code> and <code>org.khronos.openxr.permission.OPENXR_SYSTEM</code>. Both are required by the standard OpenXR loader to talk to the headset's VR runtime, and neither grants access to storage, the camera, the microphone, the network, your location or your account. There are no others.</li>
   <li><strong>No storage permission.</strong> Zero Hour reads and writes only its own app data, which Android grants to every app without a permission request. It cannot read your photos, documents, downloads, or any other app's data.</li>
 </ul>
 <h2 id="4-data-stored-on-your-device">4. Data stored on your device</h2>
