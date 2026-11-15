@@ -19,6 +19,10 @@ python -m http.server 8765
 | `support.html` | Support contact and bug-report guidance — **the store's support URL** |
 | `privacy.html` | Privacy policy — **the store's privacy policy URL** |
 | `terms.html` | Terms and conditions — **the store's terms of service URL** |
+| `zerohour.html` | Zero Hour product page — **the Zero Hour store listing's website URL** |
+| `zerohour-support.html` | Zero Hour support, controls help, bug reports — **Zero Hour's support URL** |
+| `zerohour-privacy.html` | Zero Hour privacy policy — **Zero Hour's privacy policy URL** |
+| `zerohour-terms.html` | Zero Hour terms and conditions — **Zero Hour's terms of service URL** |
 | `404.html` | Served by Pages for unknown paths |
 | `style.css` | Every page's styling |
 
