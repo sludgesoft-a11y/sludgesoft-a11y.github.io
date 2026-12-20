@@ -43,12 +43,12 @@
 <h1 id="privacy-policy">Privacy Policy</h1>
 <p class="meta"><strong>Application:</strong> Zero Hour (<code>com.sludgesoft.reloadarcade</code>)<br>
 <strong>Publisher:</strong> SludgeSoft<br>
-<strong>Effective date:</strong> 15 November 2026<br>
-<strong>Last updated:</strong> 15 November 2026</p>
+<strong>Effective date:</strong> 20 December 2026<br>
+<strong>Last updated:</strong> 20 December 2026</p>
 <hr>
 <h2 id="summary">Summary</h2>
 <p><strong>Zero Hour does not collect, transmit or share any personal data.</strong></p>
-<p>The game has no account system, no online features, and contains no analytics, advertising, crash-reporting or telemetry components. Your scores, settings and unlocks are saved on your headset and nowhere else.</p>
+<p>The game has no account system, no online features, and contains no analytics, advertising, crash-reporting or telemetry components. Your scores, progress and settings are saved on your headset and nowhere else.</p>
 <p>The remainder of this policy explains that in the detail the Meta Horizon Store requires.</p>
 <hr>
 <h2 id="1-who-we-are">1. Who we are</h2>
@@ -56,21 +56,22 @@
 <p>For the purposes of UK GDPR and the EU General Data Protection Regulation, SludgeSoft would be the data controller for any personal data processed through Zero Hour. As set out below, we do not process any.</p>
 <h2 id="2-what-data-we-collect">2. What data we collect</h2>
 <p><strong>None.</strong></p>
-<p>We collect no personal data, no device identifiers, no usage analytics, no crash reports, no advertising identifiers, no location data, no voice or audio recordings, no camera imagery, no hand, body, eye or face tracking data, and no account information.</p>
+<p>We collect no personal data, no device identifiers, no usage analytics, no crash reports, no advertising identifiers, no location data, no voice or audio recordings, no camera imagery, no hand, body, eye or face tracking data, and no account information. If you play with your hands, hand position is used on the headset while you play and is never collected; section 5 explains how.</p>
 <p>We do not ask you to create an account, sign in, or provide any information about yourself.</p>
 <h2 id="3-how-the-app-is-built">3. How the app is built</h2>
 <ul>
   <li><strong>No third-party data SDKs.</strong> Zero Hour is built with the Unity engine and the standard OpenXR and Meta OpenXR libraries used to talk to the headset. Unity Analytics, Unity Cloud Diagnostics and crash reporting are switched off. There is no advertising library and no social integration.</li>
   <li><strong>No network permission.</strong> Zero Hour declares no <code>INTERNET</code> permission, so Android prevents it from opening any network connection at all. It is not that we choose not to send data; the game is technically incapable of sending it.</li>
-  <li><strong>The only permissions present.</strong> The installed package declares exactly two: <code>org.khronos.openxr.permission.OPENXR</code> and <code>org.khronos.openxr.permission.OPENXR_SYSTEM</code>. Both are required by the standard OpenXR loader to talk to the headset's VR runtime, and neither grants access to storage, the camera, the microphone, the network, your location or your account. There are no others.</li>
+  <li><strong>The only permissions present.</strong> The installed package declares exactly three. <code>org.khronos.openxr.permission.OPENXR</code> and <code>org.khronos.openxr.permission.OPENXR_SYSTEM</code> are required by the standard OpenXR loader to talk to the headset's VR runtime. <code>com.oculus.permission.HAND_TRACKING</code> lets the game receive hand positions so it can be played without controllers. None of them grants access to storage, the camera, the microphone, the network, your location or your account. There are no others.</li>
   <li><strong>No storage permission.</strong> Zero Hour reads and writes only its own app data, which Android grants to every app without a permission request. It cannot read your photos, documents, downloads, or any other app's data.</li>
 </ul>
 <h2 id="4-data-stored-on-your-device">4. Data stored on your device</h2>
-<p>Zero Hour saves a small amount of game data in its own private app storage on your headset: high scores, stages cleared, unlocked extras, and your settings (for example volume, display mode and comfort options).</p>
+<p>Zero Hour saves a small amount of game data in its own private app storage on your headset: high scores, stages cleared, and your settings (for example difficulty, display mode and choice of input).</p>
 <p>This data never leaves your headset and is not sent to us or anyone else. Uninstalling Zero Hour removes it, in the normal Android manner.</p>
-<h2 id="5-headset-sensor-data">5. Headset sensor data and passthrough</h2>
+<h2 id="5-headset-sensor-data">5. Headset sensor data, hand tracking and passthrough</h2>
 <p>To work as a virtual reality game, Zero Hour receives head and controller position data from the headset's VR runtime while it is running. This is used only to draw the correct image for your eyes and to work out where your controller is aiming. It is held in memory, never recorded, never saved and never transmitted.</p>
-<p>If you choose the optional <strong>Passthrough</strong> display mode, the headset shows your real surroundings behind the game screen. That view is composited by the headset's own system software: Zero Hour does not receive, see, record or store any camera images. Zero Hour does not use hand tracking, eye tracking, face tracking, body tracking or the microphone.</p>
+<p><strong>Hand tracking</strong> is optional. If hand tracking is switched on in your headset's settings and you play without controllers, the headset's system software works out the position of your hands and finger joints and passes those positions to Zero Hour. The game uses them, as you play, only to aim, to recognise gestures (such as firing, taking cover and choosing menu items) and to place the gun at your hand. They are held in memory, never recorded, never saved and never transmitted, and are not used to identify you. Zero Hour does not receive the camera images that hand tracking is based on. To stop it, play with controllers, choose Controllers under Options &gt; Input, or switch hand tracking off in the headset's settings.</p>
+<p>If you choose the optional <strong>Passthrough</strong> display mode, the headset shows your real surroundings behind the game screen. That view is composited by the headset's own system software: Zero Hour does not receive, see, record or store any camera images. Zero Hour does not use eye tracking, face tracking, body tracking or the microphone.</p>
 <h2 id="6-meta">6. Meta and the Horizon Store</h2>
 <p>Purchasing, downloading and running apps on a Meta Quest headset is handled by Meta under Meta's own privacy policy, which this policy does not cover. Zero Hour itself sends nothing to Meta or to us.</p>
 <h2 id="7-data-sharing-and-selling">7. Data sharing and selling</h2>
